@@ -1,4 +1,9 @@
 <div align="center">
+  <h3>MusfiqurTuhin</h3>
+  <a href="https://github.com/MusfiqurTuhin">github.com/MusfiqurTuhin</a>
+</div>
+
+<div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=3776AB&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Musfiqur+Rahman+%F0%9F%91%8B;Machine+Learning+Engineer;AI+%7C+NLP+%7C+Computer+Vision;Turning+Data+into+Insights" alt="Typing SVG" />
 </div>
 
