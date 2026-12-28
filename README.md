@@ -23,7 +23,7 @@
 <a href="mailto:musfiq@haorgrix.com"><img src="https://img.shields.io/badge/Email-musfiq@haorgrix.com-0f172a?style=flat-square" alt="Email"></a>
 
 ## Contents
-[What we can build](#what-we-can-build) | [Research](#research) | [Projects](#other-projects) | [Skills](#skills) | [Experience](#experience) | [Community](#community)
+[What we can build](#what-we-can-build) | [Research](#research) | [Projects](#other-projects) | [Skills](#skills) | [Experience](#experience) | [Education](#education) | [Community](#community)
 
 ## What we can build
 - **Connected platforms.** Public websites, member portals and internal operations systems, designed to work as one.
