@@ -9,7 +9,7 @@
     <td valign="top">
       <p><b>I'm the Chief Strategy and Technology Officer at <a href="https://haorgrix.com">HaorGrix</a>.</b> I set the technology direction, decide which products we build, and lead engineering from architecture to release.</p>
       <p>We are a <a href="https://haorgrix.com/team">team of 14</a> serving <a href="https://haorgrix.com/clients">clients in Bangladesh, the UK and the US</a>. Alongside client work, we build and run our own products.</p>
-      <p>I trained as a machine learning engineer and have published seven peer-reviewed papers. I still write code on the systems I lead.</p>
+      <p>I trained as a machine learning engineer and have published seven peer-reviewed papers. I write code on the systems I lead.</p>
     </td>
     <td width="200" align="center" valign="middle">
       <img src="assets/images/Md%20Musfiqur%20Rahman.jpg" width="160" alt="Md. Musfiqur Rahman">
