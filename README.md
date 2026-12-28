@@ -65,16 +65,16 @@ Most of these are built with the HaorGrix team. Figures were counted from the co
 ### Full systems and websites
 
 **[Fly Education](https://flyeducationbd.com)**: the complete operating system of a study-abroad consultancy, in one application.
-- **Scale:** 442 screens, 317 database tables, 138 API routes and 990 test files.
-- **Four portals:** public website, student portal, partner portal with its own API, and a 281-screen staff system for leads, applications, documents, invoices, commissions, training and reports.
+- **Scale:** 442 screens across four portals.
+- **Portals:** public website, student portal, partner portal with its own API, and a 281-screen staff system for leads, applications, documents, invoices, commissions, training and reports.
 - **Search:** 500,000+ programmes at nearly 12,000 universities in 23 countries, plus 14 free student tools, including visa status links for 195 countries.
 - **Automation:** 15+ scheduled jobs assign leads, chase overdue work, sync staff mailboxes, send reminders, watch visa changes, and refresh deadlines and exchange rates. An AI chatbot answers visitors.
 - **Stack:** Next.js, TypeScript, Prisma, PostgreSQL.
 
 **[Pi Credits](https://picredits.com)**: multi-tenant SaaS that funds medication for personal-injury clients and tracks every dollar to settlement.
-- **Scale:** 94 screens, 31 database tables and 9 user roles, with a branded subdomain for each company.
+- **Scale:** 94 screens, with a branded space for each company.
 - **Covers:** prepaid credit wallets, a transaction ledger, prescriptions, pharmacy orders and invoices, case liens and partner commissions.
-- **Automation:** renews subscriptions, tops up low wallets, grants monthly credits, warns before credits expire, and finishes paid sign-ups that were interrupted.
+- **Automation:** renews subscriptions, tops up low wallets, grants monthly credits and warns before credits expire.
 - **Stack:** Next.js, Prisma, PostgreSQL.
 
 **[HaorGrix](https://haorgrix.com)**: agency website, product catalogue and free tool platform.
@@ -87,14 +87,10 @@ Most of these are built with the HaorGrix team. Figures were counted from the co
 - **Automation:** 14 automations handle uptime checks, follow-up reminders, scheduled publishing, search-engine pings, backup checks, SEO audits, and daily to quarterly reports.
 - **Stack:** Next.js, Payload CMS, PostgreSQL.
 
-**QuantumMed**: healthcare and pharmacy-commerce platform for a US company. Contributor, 180+ commits.
-- **Scale:** 9 backend services behind an API gateway, with 61 database tables.
-- **Covers:** patients, family accounts, clinical records, medications, pharmacies, offers and orders.
-- **Automation:** runs month-end pharmacy payouts, and suspends or reinstates pharmacies every night as their licences lapse or renew.
-- **Stack:** NestJS, React, Prisma, PostgreSQL.
+**QuantumMed**: healthcare and pharmacy-commerce platform for a US company. Contributor.
 
 **[Bangladesh Theatre Caravan 2026](https://bangladeshtheatrecaravan2026.com)**: bilingual website and submission system for a national theatre festival.
-- **Covers:** an open call that opens and closes by itself, encrypted ID numbers, review statuses, analysis, CSV export and a site editor for staff.
+- **Covers:** open-call submissions, review and a site editor for staff.
 - **Automation:** emails every applicant and the festival office on submission, and deploys on every release.
 - **Stack:** Next.js, PostgreSQL.
 
@@ -127,7 +123,7 @@ Most of these are built with the HaorGrix team. Figures were counted from the co
 ### AI agents and MCP servers
 
 - **[MCP servers](https://haorgrix.com/products/mcp)**: 34 servers with 2,500+ tools that let AI assistants operate Cloudflare, AWS, Hetzner, GitHub, Meta, Google Analytics, Stripe, WordPress and more. Changes run as a dry run first, and destructive ones need an exact confirmation.
-- **HaorGrix Gateway**: one address that connects ChatGPT, Gemini, Claude and other MCP clients to 15 of those services. Invitation only, with two-factor sign-in and a log of every call.
+- **HaorGrix Gateway**: connects ChatGPT, Gemini and Claude to business tools through one secure address.
 - **FizzBrush CMS MCP**: 172 tools that let an AI agent run a business website: content, SEO, enquiries, quotes, reviews, email and reports.
 
 ### Odoo and ERP
