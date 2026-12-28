@@ -41,7 +41,7 @@ Seven peer-reviewed papers (six IEEE, one Springer Nature). First author on four
 
 **Language-model security**
 - **[A Reproducible Benchmark for Prompt Injection Vulnerability Assessment in Small-To-Medium Language Models](https://ieeexplore.ieee.org/document/11490549)**
-  Tested 10 small open models, run locally, against 225 adversarial prompts (2,250 runs), judged by two LLM judges. Attack success averaged 65.2% and ranged from 0.44% to 97.3%. IEEE ICCIT 2025. First author.
+  Tested 10 small open models, run locally, against 225 adversarial prompts (2,250 runs), judged by two LLM judges. Attack success averaged 65.2% and ranged from 0.44% to 97.3%. IEEE ICCIT 2025. First author. [Code and results](https://github.com/MusfiqurTuhin/prompt-injection-benchmark).
 
 **Computer vision**
 - **[Multi-Level Ensemble Learning for Fine-Grained Classification of Traditional Bangladeshi Dress](https://ieeexplore.ieee.org/abstract/document/11355605)**
