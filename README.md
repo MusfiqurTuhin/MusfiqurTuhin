@@ -60,41 +60,86 @@ Seven peer-reviewed papers (six IEEE, one Springer Nature). First author on four
   A stacking ensemble trained on 350 weekly measurements from a bio-slurry field trial (maize and Napier grass), with data from Gazipur Agricultural University. It predicts emissions with R2 0.66 and prices them at $49 to $124 per hectare per year across five treatments. IEEE STI 2025. First author. [Code](https://github.com/MusfiqurTuhin/BioSlurry-Methane-Emission-Prediction) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/bioslurry-methane-emission) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/bio-slurry-methane-emission-dataset)
 
 ## Other projects
-Most of these are built with the HaorGrix team.
+Most of these are built with the HaorGrix team. Figures were counted from the code and live sites in December 2026.
 
-**Full systems and websites**
-- **[Fly Education](https://flyeducationbd.com)**: study-abroad website, student tools and CRM for an education consultancy in Bangladesh (Next.js, Prisma, PostgreSQL).
-- **[HaorGrix](https://haorgrix.com)**: the agency's website, product pages and free online tools (Next.js, PostgreSQL).
-- **[Pi Credits](https://picredits.com)**: multi-tenant SaaS that funds medication for personal-injury clients and keeps the lien records (Next.js, Prisma).
-- **[FizzBrush](https://fizzbrush.com)**: website and content system for a London painting and decorating company (Next.js, Payload CMS).
-- **QuantumMed**: healthcare and pharmacy-commerce platform for a US company, built as microservices (TypeScript, Prisma). Contributor.
-- **[Bangladesh Theatre Caravan 2026](https://bangladeshtheatrecaravan2026.com)**: festival site with an open-call portal and submissions backend (Next.js, PostgreSQL).
-- **[Lexfin Consulting](https://lexfinconsulting.com)**: brand identity and website for a legal and commercial advisory firm in Dhaka.
+### Full systems and websites
 
-**Editor extension**
-- **[FileGrix](https://github.com/HaorGrix/ultimate-viewer)**: free, open-source VS Code extension that opens, edits and converts PDF, Word, Excel, LaTeX and 500+ other file types, fully offline. [Product page](https://haorgrix.com/products/filegrix)
+**[Fly Education](https://flyeducationbd.com)**: the complete operating system of a study-abroad consultancy, in one application.
+- **Scale:** 442 screens, 317 database tables, 138 API routes and 990 test files.
+- **Four portals:** public website, student portal, partner portal with its own API, and a 281-screen staff system for leads, applications, documents, invoices, commissions, training and reports.
+- **Search:** 500,000+ programmes at nearly 12,000 universities in 23 countries, plus 14 free student tools, including visa status links for 195 countries.
+- **Automation:** 15+ scheduled jobs assign leads, chase overdue work, sync staff mailboxes, send reminders, watch visa changes, and refresh deadlines and exchange rates. An AI chatbot answers visitors.
+- **Stack:** Next.js, TypeScript, Prisma, PostgreSQL.
 
-**Desktop and cross-platform apps**
-- **[ClipGrix](https://haorgrix.com/products/clipgrix)**: encrypted clipboard history for Mac, Windows and Linux (Swift, C#). Early access.
-- **[TaskGrix](https://haorgrix.com/products/taskgrix)**: sticky to-do notes for the Mac desktop, with subtasks, reminders and repeat rules (Swift). Early access.
+**[Pi Credits](https://picredits.com)**: multi-tenant SaaS that funds medication for personal-injury clients and tracks every dollar to settlement.
+- **Scale:** 94 screens, 31 database tables and 9 user roles, with a branded subdomain for each company.
+- **Covers:** prepaid credit wallets, a transaction ledger, prescriptions, pharmacy orders and invoices, case liens and partner commissions.
+- **Automation:** renews subscriptions, tops up low wallets, grants monthly credits, warns before credits expire, and finishes paid sign-ups that were interrupted.
+- **Stack:** Next.js, Prisma, PostgreSQL.
 
-**Lead generation and email**
-- **[Prospector](https://haorgrix.com/products/prospector)**: finds people who match a customer profile and verifies their work email.
-- **[Clearlist](https://haorgrix.com/products/clearlist)**: checks email lists for dead, fake and risky addresses before a campaign (TypeScript, Node.js).
+**[HaorGrix](https://haorgrix.com)**: agency website, product catalogue and free tool platform.
+- **Scale:** 700 published pages, 320 online tools and 580+ test files.
+- **Includes:** an AI chatbot, lead capture and CRM, case studies, a blog and first-party analytics.
+- **Stack:** Next.js, TypeScript, PostgreSQL.
 
-**AI agents and MCP servers**
-- **[MCP servers](https://haorgrix.com/products/mcp)**: 34 servers that let AI assistants work with Cloudflare, AWS, GitHub, Google Analytics, Meta and more, with dry runs by default (TypeScript).
-- **HaorGrix Gateway**: one secure address that gives ChatGPT, Gemini, Claude and other MCP clients read-only access to those tools.
-- **FizzBrush CMS MCP**: lets an AI agent manage a live website's pages, posts and media, with an audit log.
+**[FizzBrush](https://fizzbrush.com)**: website, CMS and back office for a London painting and decorating company.
+- **Covers:** pages, blog, enquiries, quotes, jobs, invoices, keyword and competitor tracking, and privacy requests.
+- **Automation:** 14 automations handle uptime checks, follow-up reminders, scheduled publishing, search-engine pings, backup checks, SEO audits, and daily to quarterly reports.
+- **Stack:** Next.js, Payload CMS, PostgreSQL.
 
-**Odoo and ERP**
-- **[Pivot to PDF](https://apps.odoo.com/apps/modules/19.0/pivot2pdf)**: exports Odoo pivot reports as PDF. Main developer, at Metamorphosis.
-- **Barikoi Maps for Odoo**: address autocomplete and maps for Bangladesh inside Odoo 19. Co-developer, at Metamorphosis.
-- **Smart Replenishment**: Odoo 18 module that works out safety stock and reorder points from a company's own history (Python).
-- **Odoo CRM mobile app**: Flutter app for Odoo CRM.
+**QuantumMed**: healthcare and pharmacy-commerce platform for a US company. Contributor, 180+ commits.
+- **Scale:** 9 backend services behind an API gateway, with 61 database tables.
+- **Covers:** patients, family accounts, clinical records, medications, pharmacies, offers and orders.
+- **Automation:** runs month-end pharmacy payouts, and suspends or reinstates pharmacies every night as their licences lapse or renew.
+- **Stack:** NestJS, React, Prisma, PostgreSQL.
 
-**Free online tools**
-- **[HaorGrix Tools](https://haorgrix.com/tools/)**: 320 free tools for PDFs, images, audio, video, text, business and study. No sign-up.
+**[Bangladesh Theatre Caravan 2026](https://bangladeshtheatrecaravan2026.com)**: bilingual website and submission system for a national theatre festival.
+- **Covers:** an open call that opens and closes by itself, encrypted ID numbers, review statuses, analysis, CSV export and a site editor for staff.
+- **Automation:** emails every applicant and the festival office on submission, and deploys on every release.
+- **Stack:** Next.js, PostgreSQL.
+
+**[Lexfin Consulting](https://lexfinconsulting.com)**: logo, visual identity, brand guidelines and website for a legal and commercial advisory firm in Dhaka.
+
+### Editor extension
+
+**[FileGrix](https://github.com/HaorGrix/ultimate-viewer)**: free, open-source file viewer, editor and converter for VS Code, Cursor, Windsurf and other editors built on VS Code.
+- **Scale:** opens 527 file types, edits 515 and converts between 5,186 format pairs. 3,400+ downloads, rated 5.0 on Open VSX.
+- **Covers:** PDF, Word, Excel, PowerPoint, LaTeX, SQLite, Parquet, archives, notebooks, audio and video.
+- **Private:** runs on your computer, with no network calls and no telemetry. [Product page](https://haorgrix.com/products/filegrix)
+
+### Desktop and cross-platform apps
+
+**[ClipGrix](https://haorgrix.com/products/clipgrix)**: encrypted clipboard history for Mac, Windows and Linux. Early access.
+- Keeps text, rich text, images and files, and pastes them back with the original formatting.
+- Finds text inside images on the Mac, and deletes saved passwords 24 hours after last use.
+- **Stack:** Swift, C#.
+
+**[TaskGrix](https://haorgrix.com/products/taskgrix)**: sticky task manager that also works as a shared task board for AI agents. Early access.
+- Subtasks, reminders, repeat rules, lists that fill themselves on the planned day, and 14 days of automatic backups.
+- A built-in MCP connector lets AI agents read, add and update tasks. Account sync is optional.
+- **Stack:** Swift on Mac, Tauri for the Windows and Linux edition, Node.js and PostgreSQL for sync.
+
+### Lead generation and email
+
+- **[Prospector](https://haorgrix.com/products/prospector)**: turns a customer description into a verified lead list in five automated steps: describe, find, enrich, verify, export. 20+ fields per lead, including seniority, company size and tech stack.
+- **[Clearlist](https://haorgrix.com/products/clearlist)**: checks the format, domain, mail server and mailbox of every address on a list. After one client's list was cleaned, its bounce rate went from 6.7% to 1.6% in a month.
+
+### AI agents and MCP servers
+
+- **[MCP servers](https://haorgrix.com/products/mcp)**: 34 servers with 2,500+ tools that let AI assistants operate Cloudflare, AWS, Hetzner, GitHub, Meta, Google Analytics, Stripe, WordPress and more. Changes run as a dry run first, and destructive ones need an exact confirmation.
+- **HaorGrix Gateway**: one address that connects ChatGPT, Gemini, Claude and other MCP clients to 15 of those services. Invitation only, with two-factor sign-in and a log of every call.
+- **FizzBrush CMS MCP**: 172 tools that let an AI agent run a business website: content, SEO, enquiries, quotes, reviews, email and reports.
+
+### Odoo and ERP
+
+- **[Pivot to PDF](https://apps.odoo.com/apps/modules/19.0/pivot2pdf)**: adds one-click PDF export to every Odoo 19 pivot report. Sold on the Odoo App Store. Main developer, at Metamorphosis.
+- **Barikoi Maps for Odoo**: six connected modules for Odoo 19: address autocomplete, single and batch geocoding, nearby-partner search and website maps for Bangladesh. Co-developer, at Metamorphosis.
+- **Smart Replenishment**: Odoo 18 module that recalculates safety stock and reorder points every week from real demand and supplier lead times, and flags what to order first.
+- **Odoo CRM mobile app**: Flutter app with separate manager and field-worker views, covering leads, pipeline, contacts, activities, quotations, invoices, maps and reports.
+
+### Free online tools
+
+**[HaorGrix Tools](https://haorgrix.com/tools/)**: 320 free tools in 13 categories, with no sign-up. Includes 39 for audio and video, 37 for developers, 34 for business and finance, 32 for study and research, 30 for images and 27 for PDFs. Most run entirely on your device.
 
 ## Skills
 - **Languages:** TypeScript, JavaScript, Python, Swift, Ruby, PHP, SQL, Java, C++
