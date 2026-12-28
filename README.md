@@ -1,146 +1,82 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=3776AB&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Musfiqur+Rahman+%F0%9F%91%8B;Machine+Learning+Engineer;AI+%7C+NLP+%7C+Computer+Vision;Turning+Data+into+Insights" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <a href="http://musfiqurtuhin.me"><img src="https://img.shields.io/badge/Portfolio-musfiqurtuhin.me-blue?style=flat-square&logo=google-chrome&logoColor=white" /></a>
-  <a href="https://scholar.google.com/citations?user=yLdzv6IAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-Citations-4285F4?style=flat-square&logo=google-scholar&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/mdmusfiqurrahmantuhin/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/MusfiqurTuhin"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" /></a>
-  <a href="https://www.behance.net/musfiqurtuhin"><img src="https://img.shields.io/badge/Behance-Portfolio-1769FF?style=flat-square&logo=behance&logoColor=white" /></a>
-  <a href="https://www.fiverr.com/musfiqur_"><img src="https://img.shields.io/badge/Fiverr-5★_Designer-1DBF73?style=flat-square&logo=fiverr&logoColor=white" /></a>
-  <br/>
-  <a href="https://www.facebook.com/TuhinMusfiqur"><img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=flat-square&logo=facebook&logoColor=white" /></a>
-  <a href="https://www.instagram.com/musfiqur___tuhin/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
-  <a href="https://twitter.com/Musfiqur_Tuhin"><img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=flat-square&logo=twitter&logoColor=white" /></a>
-  <a href="https://www.youtube.com/@musfiqurtuhin"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat-square&logo=youtube&logoColor=white" /></a>
-  <a href="mailto:musfiqurrahmantu@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://wa.me/+8801521563251"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=flat-square&logo=whatsapp&logoColor=white" /></a>
-</div>
-
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-light.svg" alt="Md. Musfiqur Rahman, Chief Strategy and Technology Officer at HaorGrix" width="100%">
+</picture>
 
 <table>
   <tr>
-    <td width="62%" valign="top">
-      <h2>🚀 About Me</h2>
-      <p>
-        <b>Chief Strategy Officer (CSO) & Tech Lead</b> at HaorGrix, and a Machine Learning Engineer specializing in scalable ML systems, deep learning research, and intelligent software. B.Sc. in <b>Computer Science & Engineering</b> (Major: Data Science) from <b>United International University</b>.
-      </p>
-      <ul>
-        <li>🚀 CSO & Tech Lead @ <b>HaorGrix</b> — June 2026–Present</li>
-        <li>🔭 ML Engineer @ <b>Metamorphosis Ltd.</b> — Nov 2025–June 2026</li>
-        <li>📄 <b>7 peer-reviewed publications</b> — IEEE & Springer</li>
-        <li>🌐 Founder & Lead Dev — <b>ViolenceTracker.org</b> (LLM/GenAI, 1000+ news/day)</li>
-        <li>🎨 Independent Freelancer — <b>20+ international design projects</b>, consistent 5/5 stars</li>
-        <li>📍 House 17, Road 10, Block A, East Vatara, Dhaka 1212, Bangladesh</li>
-      </ul>
+    <td valign="top">
+      <p><b>I'm the Chief Strategy and Technology Officer at <a href="https://github.com/HaorGrix">HaorGrix</a>.</b> We build websites, cross-platform applications, connected digital ecosystems, and automation for businesses, while also creating and maintaining our own products and open-source tools. We integrate AI, data, and emerging technologies to expand what's possible through software and engineering.</p>
+      <p>Machine learning engineer by training (B.Sc. in Computer Science and Engineering, Data Science major, United International University). My earlier research includes seven peer-reviewed papers on deep learning, mostly addressing Bangladeshi problems in agriculture, language, culture and road safety, along with digital image forensics and language-model robustness.</p>
     </td>
-    <td width="38%" align="center" valign="middle">
-      <img src="assets/images/Md%20Musfiqur%20Rahman.jpg" width="200px" style="border-radius:50%" alt="Md Musfiqur Rahman" />
+    <td width="200" align="center" valign="middle">
+      <img src="assets/images/Md%20Musfiqur%20Rahman.jpg" width="160" alt="Md. Musfiqur Rahman">
     </td>
   </tr>
 </table>
 
-<br/>
+<a href="http://musfiqurtuhin.me"><img src="https://img.shields.io/badge/Portfolio-musfiqurtuhin.me-0d9488?style=flat-square" alt="Portfolio"></a>
+<a href="https://scholar.google.com/citations?user=yLdzv6IAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-7_papers-4285F4?style=flat-square&logo=google-scholar&logoColor=white" alt="Google Scholar"></a>
+<a href="https://www.linkedin.com/in/mdmusfiqurrahmantuhin/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://haorgrix.com"><img src="https://img.shields.io/badge/HaorGrix-haorgrix.com-0f172a?style=flat-square" alt="HaorGrix"></a>
+<a href="mailto:musfiq@haorgrix.com"><img src="https://img.shields.io/badge/Email-musfiq@haorgrix.com-0f172a?style=flat-square" alt="Email"></a>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MusfiqurTuhin&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</div>
+## Contents
+[What we can build](#what-we-can-build) | [Research](#research) | [Projects](#other-projects) | [Skills](#skills) | [Experience](#experience)
 
-<br/>
+## What we can build
+- **Connected platforms.** Public websites, member portals and internal operations systems, designed to work as one.
+- **Apps for every screen.** Mobile and desktop applications that share logic, design and data with the web.
+- **Multi-tenant SaaS.** White-label products with role-based access, subscriptions, wallets and metered billing.
+- **Integrations and data.** Payments, carrier and partner APIs, messaging and reporting pipelines that connect existing systems.
+- **Automation and AI.** Workflows, assistants and agents that take over repetitive work, with AI applied where it earns its place.
+- **Secure infrastructure.** Hosting, DevOps, monitoring and secrets management, run under strict security practices.
+- **Developer tools.** MCP servers, extensions and open-source utilities.
 
-## 🛠️ Technical Skills
+More from the team at **[github.com/HaorGrix](https://github.com/HaorGrix)**.
 
-<div align="center">
+## Research
+Seven peer-reviewed papers (six IEEE, one Springer Nature). First author on four.
 
-| **Category** | **Technologies** |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
-| **ML & AI** | ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Keras](https://img.shields.io/badge/-Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/-Scikit_Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![HuggingFace](https://img.shields.io/badge/-Transformers-FFD21F?style=flat-square&logo=huggingface&logoColor=black) |
-| **Tools** | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Colab](https://img.shields.io/badge/-Colab-F9AB00?style=flat-square&logo=google-colab&logoColor=black) ![Roboflow](https://img.shields.io/badge/-Roboflow-6706CE?style=flat-square&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
-| **Design** | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Illustrator](https://img.shields.io/badge/-Illustrator-FF9A00?style=flat-square&logo=adobe-illustrator&logoColor=white) ![Canva](https://img.shields.io/badge/-Canva-00C4CC?style=flat-square&logo=canva&logoColor=white) |
+**Language-model security**
+- **[A Reproducible Benchmark for Prompt Injection Vulnerability Assessment in Small-To-Medium Language Models](https://ieeexplore.ieee.org/document/11490549)**
+  Tested 10 small open models, run locally, against 225 adversarial prompts (2,250 runs), judged by two LLM judges. Attack success averaged 65.2% and ranged from 0.44% to 97.3%. IEEE ICCIT 2025. First author.
 
-</div>
+**Computer vision**
+- **[Multi-Level Ensemble Learning for Fine-Grained Classification of Traditional Bangladeshi Dress](https://ieeexplore.ieee.org/abstract/document/11355605)**
+  BanglaDressNet: 8,000 web-collected images of 16 Bangladeshi garments. A weighted ensemble of three CNNs reached 96.75% accuracy, against 95.75% for the best single model. IEEE EICT 2025. First author. [Code](https://github.com/MusfiqurTuhin/BanglaDressNet-Classification) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/bangladressnet) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/bangladressnet)
+- **[Plant Disease Recognition from the Perspective of Bangladesh](https://ieeexplore.ieee.org/abstract/document/11013222)**
+  Six CNNs and an ensemble of three, compared on 19 disease classes across five staple crops (corn, potato, rice, tomato, wheat), built from public Kaggle datasets. The ensemble reached 95.45% test accuracy, a small edge over the best single model (95.31%). IEEE ECCE 2025. First author. [Code](https://github.com/MusfiqurTuhin/Plant-Disease-Recognition-from-the-Perspective-of-Bangladesh) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/BCDD) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/bangladeshi-crops-disease-dataset-bcdd)
+- **[Deep Learning-Based Recognition of Recaptured Images for Digital Media Authentication](https://ieeexplore.ieee.org/document/11491836)**
+  A new public dataset of 1,088 photos: originals and re-photographed screens, shot on three phones. DenseNet201 reached 99.12% on colour images and Xception 99.01% on edge-detected ones. IEEE ICCIT 2025. Co-author. [Code and dataset](https://github.com/iamthejahid/recaptured-image-recognition).
+- **[A Comparative Analysis of Various Deep Learning Models for Traffic Signs Recognition from the Perspective of Bangladesh](https://link.springer.com/chapter/10.1007/978-981-99-8937-9_37)**
+  2,000+ photos of 13 Bangladeshi road sign types, expanded to 8,386 images by augmentation. Nine models compared; a Vision Transformer scored 99.91% validation accuracy after fine-tuning. Springer Nature, BIM 2023. Co-author. [Code](https://github.com/MusfiqurTuhin/Traffic-Sign-Recognition-Bangladesh-BIM) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/BTSR-13) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/bangladeshi-traffic-signs-btsr-13)
 
-<br/>
+**Language and environment**
+- **[Bengali Fake News Detection: A Multi-Layered LSTM Ensemble Approach](https://ieeexplore.ieee.org/abstract/document/11171927)**
+  A Bangla news dataset of about 11,800 articles (roughly half fake), including 200+ fake items the authors collected from mainstream outlets. An LSTM ensemble reached 82.43% accuracy, ahead of SVM (80%) and a voting ensemble (81%). IEEE QPAIN 2025. Co-author. [Code](https://github.com/MusfiqurTuhin/Bengali-Fake-News-Detection) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/bengali-fake-news) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/bengali-fake-news-detection-dataset)
+- **[Predictive Assessment and Social-Cost Estimation of Methane Emissions in Bio-Slurry Amended Systems](https://ieeexplore.ieee.org/abstract/document/11367519)**
+  A stacking ensemble trained on 350 weekly measurements from a bio-slurry field trial (maize and Napier grass), with data from Gazipur Agricultural University. It predicts emissions with R2 0.66 and prices them at $49 to $124 per hectare per year across five treatments. IEEE STI 2025. First author. [Code](https://github.com/MusfiqurTuhin/BioSlurry-Methane-Emission-Prediction) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/bioslurry-methane-emission) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/bio-slurry-methane-emission-dataset)
 
-## 📚 Research & Publications
+## Other projects
+- **[BhangariWala](https://github.com/sonjoy2074/Bhangariwala-SElab)**: recyclable pickup and selling platform (TypeScript).
+- **RiceResQ**: AI rice disease detection and pesticide recommendation. Champion, Final Year Design Project, Fall 2024.
+- **[CSEasy](https://github.com/MusfiqurTuhin/CSEasy_Project)**: Bangla CSE content platform (PHP).
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Publications-7-4285F4?style=flat-square&logo=google-scholar&logoColor=white" />
-  <img src="https://img.shields.io/badge/IEEE-5_Papers-00629B?style=flat-square&logo=ieee&logoColor=white" />
-  <img src="https://img.shields.io/badge/Springer-1_Paper-BB2626?style=flat-square&logo=springer&logoColor=white" />
-</div>
+## Skills
+- **Languages:** Python, TypeScript, JavaScript, Java, C++, PHP, SQL
+- **ML and AI:** TensorFlow, PyTorch, Keras, scikit-learn, OpenCV, Hugging Face Transformers
+- **Tools:** Git, Docker, Linux, Colab, Roboflow
+- **Design:** Figma, Illustrator, Canva
 
-<br/>
+## Experience
+- **Chief Strategy and Technology Officer**, HaorGrix, June 2026 to present. Technical strategy and engineering delivery.
+- **Machine Learning Engineer**, Metamorphosis Ltd., Nov 2025 to June 2026.
+- **Independent freelancer** (graphic and web design), 2020 to present. 20+ international projects, consistent 5/5 on Fiverr.
 
-| # | Title | Venue | Link |
-| :-: | :--- | :--- | :-: |
-| 1 | **Deep Learning-Based Recognition of Recaptured Images for Digital Media Authentication** | IEEE ICCIT 2025 (28th) | [![IEEE](https://img.shields.io/badge/IEEE-Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11491836) |
-| 2 | **A Reproducible Benchmark for Prompt Injection Vulnerability Assessment in Small-To-Medium Language Models** | IEEE ICCIT 2025 (28th) | [![IEEE](https://img.shields.io/badge/IEEE-Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11490549) |
-| 3 | **Bengali Fake News Detection: A Multi-Layered LSTM Ensemble Approach** | IEEE QPAIN 2025 | [![IEEE](https://img.shields.io/badge/IEEE-Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11171927) |
-| 4 | **Multi-Level Ensemble Learning for Fine-Grained Classification of Traditional Bangladeshi Dress Using Deep Transfer Models** | IEEE EICT 2025 (7th) | [![IEEE](https://img.shields.io/badge/IEEE-Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11355605) |
-| 5 | **Predictive Assessment and Social-Cost Estimation of Methane Emissions in Bio-Slurry Amended Systems** | IEEE STI 2025 (7th) | [![IEEE](https://img.shields.io/badge/IEEE-Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11367519) |
-| 6 | **Plant Disease Recognition from the Perspective of Bangladesh: A Comparative Study of Deep Learning Models and Ensemble Techniques** | IEEE ECCE 2025 | [![IEEE](https://img.shields.io/badge/IEEE-Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11013222) |
-| 7 | **A Comparative Analysis of Various Deep Learning Models for Traffic Signs Recognition from the Perspective of Bangladesh** | Springer Nature, BIM 2023 | [![Springer](https://img.shields.io/badge/Springer-Nature-BB2626?style=flat-square&logo=springer&logoColor=white)](https://link.springer.com/chapter/10.1007/978-981-99-8937-9_37) |
+## Education
+- B.Sc. in Computer Science and Engineering (Major: Data Science), United International University, 2021 to 2025.
 
-<br/>
-
-## 🏆 Featured Projects
-
-<div align="center">
-
-| **Project** | **Description** | **Tech** |
-| :--- | :--- | :--- |
-| **[ViolenceTracker.org](https://violencetracker.org)** | 100% automated LLM/GenAI system aggregating & analyzing 1000+ news items/day for political violence tracking | 🤖 LLM, Python |
-| **[Market Intelligence Tool](https://github.com/MusfiqurTuhin/market-intelligence-tool)** | Automated scraping & ML analysis of freelance markets | 🐍 Python, ML |
-| **[RiceResQ](https://github.com/MusfiqurTuhin)** | AI rice disease detection & pesticide recommendation — Final Year Design Project Champion | 🌾 AI, IoT |
-| **[BhangariWala](https://github.com/sonjoy2074/Bhangariwala-SElab)** | Recyclable pickup & selling platform | 📘 TypeScript |
-| **[CSeasy](https://github.com/MusfiqurTuhin)** | Bangla CSE content platform | 🌐 PHP |
-
-</div>
-
-<br/>
-
-## 🎓 Experience & Education
-
-### 🎓 Education
-- **B.Sc. in Computer Science & Engineering** (Major: Data Science)  
-  *United International University — 2021 to 2025*
-- **Higher Secondary Certificate (HSC)**  
-  *Border Guard Public School & College, Sylhet — 2018 to 2020*
-- **Secondary School Certificate (SSC)**  
-  *Habiganj Govt. High School — 2010 to 2018*
-
-### 💼 Work Experience
-- **Chief Strategy Officer (CSO) & Tech Lead** @ *HaorGrix* — June 2026 to Present  
-  Leading technical strategy and engineering delivery across client projects.
-- **Machine Learning Engineer** @ *Metamorphosis Ltd.* — Nov 2025 to June 2026  
-  Worked on machine learning solutions and digital transformations.
-- **Independent Freelancer** (Graphic & Web Design) — 2020 to Present  
-  20+ international branding & website projects. Consistent 5/5 stars on Fiverr.
-- **Graphic Design Intern** @ *Youth School for Social Entrepreneurs (YSSE)*
-
-### 🏅 Awards & Recognition
-- **Champion** — Final Year Design Project-I (RiceResQ: Rice Disease Detection & AI-based Pesticide Recommendation) — Fall 2024
-
-### 🌍 Leadership & Volunteering
-- **Working with march4harmony** — Citizen movement for religious cultural protection, resisting mob violence — 2025–Present
-- **Founder** @ *Muktanchol Sahittya Chorcha Kendro* — 50+ literature festivals & cultural events — 2020–Present
-- **Founder General Secretary** @ *Ovizatri* — Social service, blood donation, poverty relief — 2016–2020
-- **Child Journalist** @ *National Children's Task Force* — Child rights & advocacy — 2015–2017
-- **Patrol Leader** @ *Bangladesh Scouts, HGHS Unit* — 2013–2018
-
-<br/>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=MusfiqurTuhin&style=flat-square&color=3776AB" alt="Profile Views" />
-  <br/><br/>
-  <i>Building intelligent systems, one model at a time.</i>
-</div>
-
-<div align="center">
-  <h3>MusfiqurTuhin</h3>
-  <a href="https://github.com/MusfiqurTuhin">github.com/MusfiqurTuhin</a>
-</div>
+## Community
+- Founder, Muktanchol Sahittya Chorcha Kendro: 50+ literature festivals and cultural events, 2020 to present.
