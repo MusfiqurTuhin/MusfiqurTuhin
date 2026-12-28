@@ -93,7 +93,7 @@ Seven peer-reviewed papers (six IEEE, one Springer Nature). First author on four
 - **Design and video:** Figma, Illustrator, Canva, Remotion
 
 ## Experience
-- **Chief Strategy and Technology Officer**, HaorGrix, June 2026 to present. Technical strategy and engineering delivery.
+- **Chief Strategy and Technology Officer**, HaorGrix, April 2026 to present. Technical strategy and engineering delivery.
 - **Machine Learning Engineer**, Metamorphosis Ltd., Nov 2025 to June 2026.
 - **Independent freelancer** (graphic and web design), 2020 to present. 20+ international projects, consistent 5/5 on Fiverr.
 
