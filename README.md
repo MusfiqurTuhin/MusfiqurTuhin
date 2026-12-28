@@ -24,40 +24,26 @@
 <a href="mailto:musfiq@haorgrix.com"><img src="https://img.shields.io/badge/Email-musfiq@haorgrix.com-0f172a?style=flat-square" alt="Email"></a>
 
 ## Contents
-[How I lead](#how-i-lead) | [Flagship work](#flagship-work) | [More projects](#more-projects) | [Research](#research) | [Expertise](#expertise) | [Experience](#experience) | [Community](#community)
+[How I lead](#how-i-lead) | [Flagship work](#flagship-work) | [Milestones](#milestones) | [More projects](#more-projects) | [Research](#research) | [Expertise](#expertise) | [Experience](#experience) | [Community](#community)
 
 ## How I lead
-- **Own products, not only projects.** Client work shows us real problems. Our own products, such as FileGrix, TaskGrix and ClipGrix, turn what we learn into something lasting.
-- **One system instead of many tools.** I prefer one application with one database over a set of disconnected services, so a business sees its work in one place.
-- **Automate the routine, keep people in control.** Software handles reminders, renewals and reports. When an AI agent wants to change something, it shows the change first.
+- **Own products, not only projects.** Client work shows us real problems, and our products turn the answers into something lasting.
+- **One system instead of many tools.** A business should see its work in one place.
+- **Automate the routine, keep people in control.** When an AI agent wants to change something, it shows the change first.
 - **Privacy by design.** If a job can run on the user's own device, it should.
-- **One standard for every team.** Security, testing, releases and documentation follow the same written standard across projects.
 
 ## Flagship work
+- **[Fly Education](https://flyeducationbd.com)**: a study-abroad consultancy run from one system. I chose a single application for the public site, student portal, partner portal and staff workspace. It searches 500,000+ programmes at nearly 12,000 universities in 23 countries. Lead developer.
+- **[Pi Credits](https://picredits.com)**: medication funding for personal-injury clients in the US. Law firms prepay into a credit wallet, and every credit is tracked to settlement. Built as multi-tenant SaaS, so each company gets its own branded space. Lead developer.
+- **[FileGrix](https://github.com/HaorGrix/ultimate-viewer)**: opens 527 file types inside VS Code, Cursor and similar editors, with no network calls and no telemetry. 3,400+ downloads, rated 5.0 on Open VSX. Free and open source. Creator and main developer.
+- **[MCP servers](https://haorgrix.com/products/mcp)**: 34 servers with 2,500+ tools that let AI agents work in Cloudflare, AWS, GitHub, Meta and more. Changes run as a dry run first, and destructive ones need an exact confirmation. Lead developer.
 
-### [Fly Education](https://flyeducationbd.com)
-**Running a study-abroad consultancy from one system.** Lead developer.
-- **Problem:** students need reliable answers on programmes, visas and costs, while advisers juggle leads, files and conversations.
-- **Decision:** one application for the public website, student portal, partner portal and staff workspace, instead of separate products.
-- **Result:** 500,000+ programmes at nearly 12,000 universities in 23 countries are searchable, with 14 free student tools. Staff work across 281 screens, and scheduled jobs handle lead assignment, reminders and deadline updates.
-
-### [Pi Credits](https://picredits.com)
-**Medication funding for personal-injury clients in the US.** Lead developer.
-- **Problem:** injured clients need medication now, but their cases settle much later, and the records must hold up at settlement.
-- **Decision:** a prepaid credit wallet with a full ledger, built as multi-tenant SaaS so each company gets its own branded space.
-- **Result:** law firms and funders manage credits, prescriptions, pharmacy orders and case liens in one place.
-
-### [FileGrix](https://github.com/HaorGrix/ultimate-viewer)
-**Every file, open inside the code editor.** Creator and main developer. Free and open source.
-- **Problem:** developers leave their editor to open a PDF, spreadsheet or database, or upload private files to online converters.
-- **Decision:** do everything on the user's computer, with no network calls and no telemetry.
-- **Result:** opens 527 file types and converts between 5,186 format pairs. 3,400+ downloads, rated 5.0 on Open VSX. [Product page](https://haorgrix.com/products/filegrix)
-
-### [MCP servers](https://haorgrix.com/products/mcp)
-**Letting AI agents do real work, safely.** Lead developer.
-- **Problem:** an AI assistant with access to a company's cloud, email or ad accounts can do serious damage by mistake.
-- **Decision:** one safety model for every server. Changes run as a dry run first, and destructive ones need an exact confirmation.
-- **Result:** 34 servers with 2,500+ tools, covering Cloudflare, AWS, GitHub, Meta, Google Analytics, Stripe, WordPress and more.
+## Milestones
+- **December 2026:** FileGrix 1.0 released on the VS Code Marketplace and Open VSX.
+- **Mid-2026:** took Pi Credits from proposal to production in about six weeks, with the HaorGrix team.
+- **April 2026:** joined HaorGrix as Chief Strategy and Technology Officer.
+- **2025:** six IEEE conference papers, four as first author.
+- **2023:** first paper, on Bangladeshi traffic signs, at BIM 2023.
 
 ## More projects
 Built with the HaorGrix team unless noted.
