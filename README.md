@@ -60,27 +60,41 @@ Seven peer-reviewed papers (six IEEE, one Springer Nature). First author on four
   A stacking ensemble trained on 350 weekly measurements from a bio-slurry field trial (maize and Napier grass), with data from Gazipur Agricultural University. It predicts emissions with R2 0.66 and prices them at $49 to $124 per hectare per year across five treatments. IEEE STI 2025. First author. [Code](https://github.com/MusfiqurTuhin/BioSlurry-Methane-Emission-Prediction) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/bioslurry-methane-emission) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/bio-slurry-methane-emission-dataset)
 
 ## Other projects
-**Products, with the HaorGrix team**
-- **[FileGrix](https://github.com/HaorGrix/ultimate-viewer)**: free, open-source VS Code extension that opens, edits and converts PDF, Word, Excel, LaTeX and 500+ other file types, fully offline. [Product page](https://haorgrix.com/products/filegrix)
-- **[TaskGrix](https://haorgrix.com/products/taskgrix)**: sticky to-do notes for the Mac desktop, with subtasks, reminders and repeat rules (Swift). Early access.
-- **[ClipGrix](https://haorgrix.com/products/clipgrix)**: encrypted clipboard history for Mac, Windows and Linux (Swift, C#). Early access.
+Most of these are built with the HaorGrix team.
 
-**Websites and platforms**
-- **[Bangladesh Theatre Caravan 2026](https://bangladeshtheatrecaravan2026.com)**: festival site with an open-call portal and submissions backend (Next.js, PostgreSQL).
-- **[Bangladesh Violence Tracker](https://violencetracker.musfiqurtuhin.com/)**: map, archive and analysis of political violence reported in the news (Next.js, Prisma, Gemini).
+**Full systems and websites**
+- **[Fly Education](https://flyeducationbd.com)**: study-abroad website, student tools and CRM for an education consultancy in Bangladesh (Next.js, Prisma, PostgreSQL).
+- **[HaorGrix](https://haorgrix.com)**: the agency's website, product pages and free online tools (Next.js, PostgreSQL).
+- **[Pi Credits](https://picredits.com)**: multi-tenant SaaS that funds medication for personal-injury clients and keeps the lien records (Next.js, Prisma).
 - **[FizzBrush](https://fizzbrush.com)**: website and content system for a London painting and decorating company (Next.js, Payload CMS).
-- **[Network for People's Action](https://ournpa.org)**: website of a political platform in Bangladesh (Ruby on Rails, PostgreSQL). Main developer.
-- **[Jonovasshya](https://jonovasshya.com)**: bilingual site for a citizens' policy initiative, with its own content system (Next.js, Prisma).
+- **QuantumMed**: healthcare and pharmacy-commerce platform for a US company, built as microservices (TypeScript, Prisma). Contributor.
+- **[Bangladesh Theatre Caravan 2026](https://bangladeshtheatrecaravan2026.com)**: festival site with an open-call portal and submissions backend (Next.js, PostgreSQL).
+- **[Lexfin Consulting](https://lexfinconsulting.com)**: brand identity and website for a legal and commercial advisory firm in Dhaka.
 
-**Business tools, at Metamorphosis**
-- **[Pivot to PDF](https://apps.odoo.com/apps/modules/19.0/pivot2pdf)**: Odoo module that exports pivot reports as PDF. Main developer.
-- **Barikoi Maps for Odoo**: address autocomplete and maps for Bangladesh inside Odoo 19. Co-developer.
+**Editor extension**
+- **[FileGrix](https://github.com/HaorGrix/ultimate-viewer)**: free, open-source VS Code extension that opens, edits and converts PDF, Word, Excel, LaTeX and 500+ other file types, fully offline. [Product page](https://haorgrix.com/products/filegrix)
 
-**AI tools and university projects**
-- **[YouTube Blog Generator](https://github.com/MusfiqurTuhin/youtube-blog-generator)**: turns a YouTube video into an illustrated blog post with Gemini (Next.js).
-- **RiceResQ**: AI rice disease detection and pesticide recommendation. Champion, Final Year Design Project, Fall 2024.
-- **[BhangariWala](https://github.com/sonjoy2074/Bhangariwala-SElab)**: recyclable pickup and selling platform (TypeScript).
-- **[CSEasy](https://github.com/MusfiqurTuhin/CSEasy_Project)**: Bangla CSE content platform (PHP).
+**Desktop and cross-platform apps**
+- **[ClipGrix](https://haorgrix.com/products/clipgrix)**: encrypted clipboard history for Mac, Windows and Linux (Swift, C#). Early access.
+- **[TaskGrix](https://haorgrix.com/products/taskgrix)**: sticky to-do notes for the Mac desktop, with subtasks, reminders and repeat rules (Swift). Early access.
+
+**Lead generation and email**
+- **[Prospector](https://haorgrix.com/products/prospector)**: finds people who match a customer profile and verifies their work email.
+- **[Clearlist](https://haorgrix.com/products/clearlist)**: checks email lists for dead, fake and risky addresses before a campaign (TypeScript, Node.js).
+
+**AI agents and MCP servers**
+- **[MCP servers](https://haorgrix.com/products/mcp)**: 34 servers that let AI assistants work with Cloudflare, AWS, GitHub, Google Analytics, Meta and more, with dry runs by default (TypeScript).
+- **HaorGrix Gateway**: one secure address that gives ChatGPT, Gemini, Claude and other MCP clients read-only access to those tools.
+- **FizzBrush CMS MCP**: lets an AI agent manage a live website's pages, posts and media, with an audit log.
+
+**Odoo and ERP**
+- **[Pivot to PDF](https://apps.odoo.com/apps/modules/19.0/pivot2pdf)**: exports Odoo pivot reports as PDF. Main developer, at Metamorphosis.
+- **Barikoi Maps for Odoo**: address autocomplete and maps for Bangladesh inside Odoo 19. Co-developer, at Metamorphosis.
+- **Smart Replenishment**: Odoo 18 module that works out safety stock and reorder points from a company's own history (Python).
+- **Odoo CRM mobile app**: Flutter app for Odoo CRM.
+
+**Free online tools**
+- **[HaorGrix Tools](https://haorgrix.com/tools/)**: 320 free tools for PDFs, images, audio, video, text, business and study. No sign-up.
 
 ## Skills
 - **Languages:** TypeScript, JavaScript, Python, Swift, Ruby, PHP, SQL, Java, C++
