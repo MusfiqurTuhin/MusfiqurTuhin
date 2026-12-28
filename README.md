@@ -7,8 +7,9 @@
 <table>
   <tr>
     <td valign="top">
-      <p><b>I'm the Chief Strategy and Technology Officer at <a href="https://github.com/HaorGrix">HaorGrix</a>.</b> We build websites, cross-platform applications, connected digital ecosystems, and automation for businesses, while also creating and maintaining our own products and open-source tools. We integrate AI, data, and emerging technologies to expand what's possible through software and engineering.</p>
-      <p>Machine learning engineer by training (B.Sc. in Computer Science and Engineering, Data Science major, United International University). My earlier research includes seven peer-reviewed papers on deep learning, mostly addressing Bangladeshi problems in agriculture, language, culture and road safety, along with digital image forensics and language-model robustness.</p>
+      <p><b>I'm the Chief Strategy and Technology Officer at <a href="https://haorgrix.com">HaorGrix</a>.</b> I set the technology direction, decide which products we build, and lead engineering from architecture to release.</p>
+      <p>We are a <a href="https://haorgrix.com/team">team of 14</a> serving <a href="https://haorgrix.com/clients">clients in Bangladesh, the UK and the US</a>. Alongside client work, we build and run our own products.</p>
+      <p>I trained as a machine learning engineer and have published seven peer-reviewed papers. I still write code on the systems I lead.</p>
     </td>
     <td width="200" align="center" valign="middle">
       <img src="assets/images/Md%20Musfiqur%20Rahman.jpg" width="160" alt="Md. Musfiqur Rahman">
@@ -23,132 +24,115 @@
 <a href="mailto:musfiq@haorgrix.com"><img src="https://img.shields.io/badge/Email-musfiq@haorgrix.com-0f172a?style=flat-square" alt="Email"></a>
 
 ## Contents
-[What we can build](#what-we-can-build) | [Research](#research) | [Projects](#other-projects) | [Skills](#skills) | [Experience](#experience) | [Education](#education) | [Community](#community)
+[How I lead](#how-i-lead) | [Flagship work](#flagship-work) | [More projects](#more-projects) | [Research](#research) | [Expertise](#expertise) | [Experience](#experience) | [Community](#community)
 
-## What we can build
-- **Connected platforms.** Public websites, member portals and internal operations systems, designed to work as one.
-- **Apps for every screen.** Mobile and desktop applications that share logic, design and data with the web.
-- **Multi-tenant SaaS.** White-label products with role-based access, subscriptions, wallets and metered billing.
-- **Integrations and data.** Payments, carrier and partner APIs, messaging and reporting pipelines that connect existing systems.
-- **Automation and AI.** Workflows, assistants and agents that take over repetitive work, with AI applied where it earns its place.
-- **Secure infrastructure.** Hosting, DevOps, monitoring and secrets management, run under strict security practices.
-- **Developer tools.** MCP servers, extensions and open-source utilities.
+## How I lead
+- **Own products, not only projects.** Client work shows us real problems. Our own products, such as FileGrix, TaskGrix and ClipGrix, turn what we learn into something lasting.
+- **One system instead of many tools.** I prefer one application with one database over a set of disconnected services, so a business sees its work in one place.
+- **Automate the routine, keep people in control.** Software handles reminders, renewals and reports. When an AI agent wants to change something, it shows the change first.
+- **Privacy by design.** If a job can run on the user's own device, it should.
+- **One standard for every team.** Security, testing, releases and documentation follow the same written standard across projects.
 
-More from the team at **[github.com/HaorGrix](https://github.com/HaorGrix)**.
+## Flagship work
+
+### [Fly Education](https://flyeducationbd.com)
+**Running a study-abroad consultancy from one system.** Lead developer.
+- **Problem:** students need reliable answers on programmes, visas and costs, while advisers juggle leads, files and conversations.
+- **Decision:** one application for the public website, student portal, partner portal and staff workspace, instead of separate products.
+- **Result:** 500,000+ programmes at nearly 12,000 universities in 23 countries are searchable, with 14 free student tools. Staff work across 281 screens, and scheduled jobs handle lead assignment, reminders and deadline updates.
+
+### [Pi Credits](https://picredits.com)
+**Medication funding for personal-injury clients in the US.** Lead developer.
+- **Problem:** injured clients need medication now, but their cases settle much later, and the records must hold up at settlement.
+- **Decision:** a prepaid credit wallet with a full ledger, built as multi-tenant SaaS so each company gets its own branded space.
+- **Result:** law firms and funders manage credits, prescriptions, pharmacy orders and case liens in one place.
+
+### [FileGrix](https://github.com/HaorGrix/ultimate-viewer)
+**Every file, open inside the code editor.** Creator and main developer. Free and open source.
+- **Problem:** developers leave their editor to open a PDF, spreadsheet or database, or upload private files to online converters.
+- **Decision:** do everything on the user's computer, with no network calls and no telemetry.
+- **Result:** opens 527 file types and converts between 5,186 format pairs. 3,400+ downloads, rated 5.0 on Open VSX. [Product page](https://haorgrix.com/products/filegrix)
+
+### [MCP servers](https://haorgrix.com/products/mcp)
+**Letting AI agents do real work, safely.** Lead developer.
+- **Problem:** an AI assistant with access to a company's cloud, email or ad accounts can do serious damage by mistake.
+- **Decision:** one safety model for every server. Changes run as a dry run first, and destructive ones need an exact confirmation.
+- **Result:** 34 servers with 2,500+ tools, covering Cloudflare, AWS, GitHub, Meta, Google Analytics, Stripe, WordPress and more.
+
+## More projects
+Built with the HaorGrix team unless noted.
+
+<details>
+<summary><b>Client platforms and websites</b></summary>
+<br>
+
+- **[FizzBrush](https://fizzbrush.com)**: website, CMS and back office for a London decorating company, with 14 automations for follow-ups, publishing and reports.
+- **QuantumMed**: healthcare and pharmacy-commerce platform for a US company. Contributor.
+- **[Bangladesh Theatre Caravan 2026](https://bangladeshtheatrecaravan2026.com)**: bilingual festival website with open-call submissions, review and a site editor for staff.
+- **[Lexfin Consulting](https://lexfinconsulting.com)**: visual identity, company profile and website for a legal and financial advisory firm in Dhaka.
+
+</details>
+
+<details>
+<summary><b>HaorGrix products</b></summary>
+<br>
+
+- **[HaorGrix](https://haorgrix.com)**: agency website with 700 published pages, an AI chatbot and lead management.
+- **[HaorGrix Tools](https://haorgrix.com/tools/)**: 320 free tools for PDFs, images, audio, video, text and business. No sign-up, and most run on your device.
+- **[TaskGrix](https://haorgrix.com/products/taskgrix)**: sticky task manager for the desktop that AI agents can also read and update. Early access.
+- **[ClipGrix](https://haorgrix.com/products/clipgrix)**: encrypted clipboard history for Mac, Windows and Linux. Early access.
+- **[Prospector](https://haorgrix.com/products/prospector)**: turns a customer description into a list of leads with verified emails.
+- **[Clearlist](https://haorgrix.com/products/clearlist)**: email list cleaning. One client's bounce rate went from 6.7% to 1.6% in a month.
+
+</details>
+
+<details>
+<summary><b>AI agents, Odoo and ERP</b></summary>
+<br>
+
+- **HaorGrix Gateway**: connects ChatGPT, Gemini and Claude to business tools through one secure address.
+- **FizzBrush CMS MCP**: 172 tools that let an AI agent run a business website, from content and SEO to enquiries and quotes.
+- **[Pivot to PDF](https://apps.odoo.com/apps/modules/19.0/pivot2pdf)**: PDF export for Odoo 19 pivot reports. Main developer, at Metamorphosis.
+- **Barikoi Maps for Odoo**: six modules for address autocomplete, geocoding and maps in Bangladesh. Co-developer, at Metamorphosis.
+- **Smart Replenishment**: Odoo 18 module that recalculates safety stock and reorder points every week.
+- **Odoo CRM mobile app**: Flutter app with separate views for managers and field workers.
+
+</details>
 
 ## Research
-Seven peer-reviewed papers (six IEEE, one Springer Nature). First author on four.
+Seven peer-reviewed papers (six IEEE, one Springer Nature), first author on four. Most apply deep learning to problems in Bangladesh: agriculture, language, culture and road safety.
 
-**Language-model security**
 - **[A Reproducible Benchmark for Prompt Injection Vulnerability Assessment in Small-To-Medium Language Models](https://ieeexplore.ieee.org/document/11490549)**
   Tested 10 small open models, run locally, against 225 adversarial prompts (2,250 runs), judged by two LLM judges. Attack success averaged 65.2% and ranged from 0.44% to 97.3%. IEEE ICCIT 2025. First author. [Code and results](https://github.com/MusfiqurTuhin/prompt-injection-benchmark).
-
-**Computer vision**
 - **[Multi-Level Ensemble Learning for Fine-Grained Classification of Traditional Bangladeshi Dress](https://ieeexplore.ieee.org/abstract/document/11355605)**
   BanglaDressNet: 8,000 web-collected images of 16 Bangladeshi garments. A weighted ensemble of three CNNs reached 96.75% accuracy, against 95.75% for the best single model. IEEE EICT 2025. First author. [Code](https://github.com/MusfiqurTuhin/BanglaDressNet-Classification) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/bangladressnet) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/bangladressnet)
+- **[Predictive Assessment and Social-Cost Estimation of Methane Emissions in Bio-Slurry Amended Systems](https://ieeexplore.ieee.org/abstract/document/11367519)**
+  A stacking ensemble trained on 350 weekly measurements from a bio-slurry field trial (maize and Napier grass), with data from Gazipur Agricultural University. It predicts emissions with R2 0.66 and prices them at $49 to $124 per hectare per year across five treatments. IEEE STI 2025. First author. [Code](https://github.com/MusfiqurTuhin/BioSlurry-Methane-Emission-Prediction) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/bioslurry-methane-emission) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/bio-slurry-methane-emission-dataset)
+
+<details>
+<summary><b>Four more papers</b>: plant disease, recaptured images, traffic signs, Bengali fake news</summary>
+<br>
+
 - **[Plant Disease Recognition from the Perspective of Bangladesh](https://ieeexplore.ieee.org/abstract/document/11013222)**
   Six CNNs and an ensemble of three, compared on 19 disease classes across five staple crops (corn, potato, rice, tomato, wheat), built from public Kaggle datasets. The ensemble reached 95.45% test accuracy, a small edge over the best single model (95.31%). IEEE ECCE 2025. First author. [Code](https://github.com/MusfiqurTuhin/Plant-Disease-Recognition-from-the-Perspective-of-Bangladesh) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/BCDD) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/bangladeshi-crops-disease-dataset-bcdd)
 - **[Deep Learning-Based Recognition of Recaptured Images for Digital Media Authentication](https://ieeexplore.ieee.org/document/11491836)**
   A new public dataset of 1,088 photos: originals and re-photographed screens, shot on three phones. DenseNet201 reached 99.12% on colour images and Xception 99.01% on edge-detected ones. IEEE ICCIT 2025. Co-author. [Code](https://github.com/MusfiqurTuhin/recaptured-image-recognition) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/recaptured-images) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/recaptured-images-iccit-2025)
 - **[A Comparative Analysis of Various Deep Learning Models for Traffic Signs Recognition from the Perspective of Bangladesh](https://link.springer.com/chapter/10.1007/978-981-99-8937-9_37)**
   2,000+ photos of 13 Bangladeshi road sign types, expanded to 8,386 images by augmentation. Nine models compared; a Vision Transformer scored 99.91% validation accuracy after fine-tuning. Springer Nature, BIM 2023. Co-author. [Code](https://github.com/MusfiqurTuhin/Traffic-Sign-Recognition-Bangladesh-BIM) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/BTSR-13) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/bangladeshi-traffic-signs-btsr-13)
-
-**Language and environment**
 - **[Bengali Fake News Detection: A Multi-Layered LSTM Ensemble Approach](https://ieeexplore.ieee.org/abstract/document/11171927)**
   A Bangla news dataset of about 11,800 articles (roughly half fake), including 200+ fake items the authors collected from mainstream outlets. An LSTM ensemble reached 82.43% accuracy, ahead of SVM (80%) and a voting ensemble (81%). IEEE QPAIN 2025. Co-author. [Code](https://github.com/MusfiqurTuhin/Bengali-Fake-News-Detection) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/bengali-fake-news) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/bengali-fake-news-detection-dataset)
-- **[Predictive Assessment and Social-Cost Estimation of Methane Emissions in Bio-Slurry Amended Systems](https://ieeexplore.ieee.org/abstract/document/11367519)**
-  A stacking ensemble trained on 350 weekly measurements from a bio-slurry field trial (maize and Napier grass), with data from Gazipur Agricultural University. It predicts emissions with R2 0.66 and prices them at $49 to $124 per hectare per year across five treatments. IEEE STI 2025. First author. [Code](https://github.com/MusfiqurTuhin/BioSlurry-Methane-Emission-Prediction) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/bioslurry-methane-emission) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/bio-slurry-methane-emission-dataset)
 
-## Other projects
-Most of these are built with the HaorGrix team. Figures were counted from the code and live sites in December 2026.
+</details>
 
-### Full systems and websites
-
-**[Fly Education](https://flyeducationbd.com)**: the complete operating system of a study-abroad consultancy, in one application.
-- **Scale:** 442 screens across four portals.
-- **Portals:** public website, student portal, partner portal with its own API, and a 281-screen staff system for leads, applications, documents, invoices, commissions, training and reports.
-- **Search:** 500,000+ programmes at nearly 12,000 universities in 23 countries, plus 14 free student tools, including visa status links for 195 countries.
-- **Automation:** 15+ scheduled jobs assign leads, chase overdue work, sync staff mailboxes, send reminders, watch visa changes, and refresh deadlines and exchange rates. An AI chatbot answers visitors.
-- **Stack:** Next.js, TypeScript, Prisma, PostgreSQL.
-
-**[Pi Credits](https://picredits.com)**: multi-tenant SaaS that funds medication for personal-injury clients and tracks every dollar to settlement.
-- **Scale:** 94 screens, with a branded space for each company.
-- **Covers:** prepaid credit wallets, a transaction ledger, prescriptions, pharmacy orders and invoices, case liens and partner commissions.
-- **Automation:** renews subscriptions, tops up low wallets, grants monthly credits and warns before credits expire.
-- **Stack:** Next.js, Prisma, PostgreSQL.
-
-**[HaorGrix](https://haorgrix.com)**: agency website, product catalogue and free tool platform.
-- **Scale:** 700 published pages, 320 online tools and 580+ test files.
-- **Includes:** an AI chatbot, lead capture and CRM, case studies, a blog and first-party analytics.
-- **Stack:** Next.js, TypeScript, PostgreSQL.
-
-**[FizzBrush](https://fizzbrush.com)**: website, CMS and back office for a London painting and decorating company.
-- **Covers:** pages, blog, enquiries, quotes, jobs, invoices, keyword and competitor tracking, and privacy requests.
-- **Automation:** 14 automations handle uptime checks, follow-up reminders, scheduled publishing, search-engine pings, backup checks, SEO audits, and daily to quarterly reports.
-- **Stack:** Next.js, Payload CMS, PostgreSQL.
-
-**QuantumMed**: healthcare and pharmacy-commerce platform for a US company. Contributor.
-
-**[Bangladesh Theatre Caravan 2026](https://bangladeshtheatrecaravan2026.com)**: bilingual website and submission system for a national theatre festival.
-- **Covers:** open-call submissions, review and a site editor for staff.
-- **Automation:** emails every applicant and the festival office on submission, and deploys on every release.
-- **Stack:** Next.js, PostgreSQL.
-
-**[Lexfin Consulting](https://lexfinconsulting.com)**: logo, visual identity, brand guidelines and website for a legal and commercial advisory firm in Dhaka.
-
-### Editor extension
-
-**[FileGrix](https://github.com/HaorGrix/ultimate-viewer)**: free, open-source file viewer, editor and converter for VS Code, Cursor, Windsurf and other editors built on VS Code.
-- **Scale:** opens 527 file types, edits 515 and converts between 5,186 format pairs. 3,400+ downloads, rated 5.0 on Open VSX.
-- **Covers:** PDF, Word, Excel, PowerPoint, LaTeX, SQLite, Parquet, archives, notebooks, audio and video.
-- **Private:** runs on your computer, with no network calls and no telemetry. [Product page](https://haorgrix.com/products/filegrix)
-
-### Desktop and cross-platform apps
-
-**[ClipGrix](https://haorgrix.com/products/clipgrix)**: encrypted clipboard history for Mac, Windows and Linux. Early access.
-- Keeps text, rich text, images and files, and pastes them back with the original formatting.
-- Finds text inside images on the Mac, and deletes saved passwords 24 hours after last use.
-- **Stack:** Swift, C#.
-
-**[TaskGrix](https://haorgrix.com/products/taskgrix)**: sticky task manager that also works as a shared task board for AI agents. Early access.
-- Subtasks, reminders, repeat rules, lists that fill themselves on the planned day, and 14 days of automatic backups.
-- A built-in MCP connector lets AI agents read, add and update tasks. Account sync is optional.
-- **Stack:** Swift on Mac, Tauri for the Windows and Linux edition, Node.js and PostgreSQL for sync.
-
-### Lead generation and email
-
-- **[Prospector](https://haorgrix.com/products/prospector)**: turns a customer description into a verified lead list in five automated steps: describe, find, enrich, verify, export. 20+ fields per lead, including seniority, company size and tech stack.
-- **[Clearlist](https://haorgrix.com/products/clearlist)**: checks the format, domain, mail server and mailbox of every address on a list. After one client's list was cleaned, its bounce rate went from 6.7% to 1.6% in a month.
-
-### AI agents and MCP servers
-
-- **[MCP servers](https://haorgrix.com/products/mcp)**: 34 servers with 2,500+ tools that let AI assistants operate Cloudflare, AWS, Hetzner, GitHub, Meta, Google Analytics, Stripe, WordPress and more. Changes run as a dry run first, and destructive ones need an exact confirmation.
-- **HaorGrix Gateway**: connects ChatGPT, Gemini and Claude to business tools through one secure address.
-- **FizzBrush CMS MCP**: 172 tools that let an AI agent run a business website: content, SEO, enquiries, quotes, reviews, email and reports.
-
-### Odoo and ERP
-
-- **[Pivot to PDF](https://apps.odoo.com/apps/modules/19.0/pivot2pdf)**: adds one-click PDF export to every Odoo 19 pivot report. Sold on the Odoo App Store. Main developer, at Metamorphosis.
-- **Barikoi Maps for Odoo**: six connected modules for Odoo 19: address autocomplete, single and batch geocoding, nearby-partner search and website maps for Bangladesh. Co-developer, at Metamorphosis.
-- **Smart Replenishment**: Odoo 18 module that recalculates safety stock and reorder points every week from real demand and supplier lead times, and flags what to order first.
-- **Odoo CRM mobile app**: Flutter app with separate manager and field-worker views, covering leads, pipeline, contacts, activities, quotations, invoices, maps and reports.
-
-### Free online tools
-
-**[HaorGrix Tools](https://haorgrix.com/tools/)**: 320 free tools in 13 categories, with no sign-up. Includes 39 for audio and video, 37 for developers, 34 for business and finance, 32 for study and research, 30 for images and 27 for PDFs. Most run entirely on your device.
-
-## Skills
-- **Languages:** TypeScript, JavaScript, Python, Swift, Ruby, PHP, SQL, Java, C++
-- **Web:** React, Next.js, Tailwind CSS, Three.js, Payload CMS
-- **Backend:** Node.js, NestJS, Express, FastAPI, Ruby on Rails, Prisma, Odoo
-- **Data:** PostgreSQL, Redis, S3-compatible storage
-- **Desktop and mobile:** SwiftUI, Tauri, React Native (Expo), Flutter
-- **ML and AI:** TensorFlow, PyTorch, Keras, scikit-learn, OpenCV, Hugging Face Transformers, MCP servers, Gemini and OpenAI APIs
-- **Testing and delivery:** Vitest, Jest, Playwright, GitHub Actions, Docker, Nginx, Linux
-- **Design and video:** Figma, Illustrator, Canva, Remotion
+## Expertise
+- **Strategy and leadership:** technology direction, product strategy, system architecture, engineering standards
+- **Platforms:** multi-tenant SaaS, CRM and ERP, portals, workflow automation (TypeScript, Next.js, NestJS, PostgreSQL, Odoo)
+- **AI:** agents and MCP servers, chatbots, deep learning, computer vision, Bangla NLP (Python, PyTorch, TensorFlow)
+- **Apps:** Mac, Windows, Linux and mobile (Swift, Tauri, Flutter, React Native)
+- **Infrastructure:** cloud servers, CI/CD, security and monitoring (Linux, Docker, GitHub Actions, Cloudflare)
 
 ## Experience
-- **Chief Strategy and Technology Officer**, HaorGrix, April 2026 to present. Technical strategy and engineering delivery.
+- **Chief Strategy and Technology Officer**, HaorGrix, April 2026 to present. Technology direction, product strategy, architecture and engineering delivery across client platforms and HaorGrix products.
 - **Machine Learning Engineer**, Metamorphosis Ltd., Nov 2025 to June 2026.
 - **Independent freelancer** (graphic and web design), 2020 to present. 20+ international projects, consistent 5/5 on Fiverr.
 
