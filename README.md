@@ -16,14 +16,14 @@
   </tr>
 </table>
 
-<a href="http://musfiqurtuhin.me"><img src="https://img.shields.io/badge/Portfolio-musfiqurtuhin.me-0d9488?style=flat-square" alt="Portfolio"></a>
+<a href="https://musfiqurtuhin.me"><img src="https://img.shields.io/badge/Portfolio-musfiqurtuhin.me-0d9488?style=flat-square" alt="Portfolio"></a>
 <a href="https://scholar.google.com/citations?user=yLdzv6IAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-7_papers-4285F4?style=flat-square&logo=google-scholar&logoColor=white" alt="Google Scholar"></a>
 <a href="https://www.linkedin.com/in/mdmusfiqurrahmantuhin/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://haorgrix.com"><img src="https://img.shields.io/badge/HaorGrix-haorgrix.com-0f172a?style=flat-square" alt="HaorGrix"></a>
 <a href="mailto:musfiq@haorgrix.com"><img src="https://img.shields.io/badge/Email-musfiq@haorgrix.com-0f172a?style=flat-square" alt="Email"></a>
 
 ## Contents
-[What we can build](#what-we-can-build) | [Research](#research) | [Projects](#other-projects) | [Skills](#skills) | [Experience](#experience)
+[What we can build](#what-we-can-build) | [Research](#research) | [Projects](#other-projects) | [Skills](#skills) | [Experience](#experience) | [Community](#community)
 
 ## What we can build
 - **Connected platforms.** Public websites, member portals and internal operations systems, designed to work as one.
@@ -60,15 +60,37 @@ Seven peer-reviewed papers (six IEEE, one Springer Nature). First author on four
   A stacking ensemble trained on 350 weekly measurements from a bio-slurry field trial (maize and Napier grass), with data from Gazipur Agricultural University. It predicts emissions with R2 0.66 and prices them at $49 to $124 per hectare per year across five treatments. IEEE STI 2025. First author. [Code](https://github.com/MusfiqurTuhin/BioSlurry-Methane-Emission-Prediction) | [Hugging Face](https://huggingface.co/datasets/musfiqurtuhin/bioslurry-methane-emission) | [Kaggle](https://www.kaggle.com/datasets/musfiqurtuhin/bio-slurry-methane-emission-dataset)
 
 ## Other projects
-- **[BhangariWala](https://github.com/sonjoy2074/Bhangariwala-SElab)**: recyclable pickup and selling platform (TypeScript).
+**Products, with the HaorGrix team**
+- **[FileGrix](https://github.com/HaorGrix/ultimate-viewer)**: free, open-source VS Code extension that opens, edits and converts PDF, Word, Excel, LaTeX and 500+ other file types, fully offline. [Product page](https://haorgrix.com/products/filegrix)
+- **[TaskGrix](https://haorgrix.com/products/taskgrix)**: sticky to-do notes for the Mac desktop, with subtasks, reminders and repeat rules (Swift). Early access.
+- **[ClipGrix](https://haorgrix.com/products/clipgrix)**: encrypted clipboard history for Mac, Windows and Linux (Swift, C#). Early access.
+
+**Websites and platforms**
+- **[Bangladesh Theatre Caravan 2026](https://bangladeshtheatrecaravan2026.com)**: festival site with an open-call portal and submissions backend (Next.js, PostgreSQL).
+- **[Bangladesh Violence Tracker](https://violencetracker.musfiqurtuhin.com/)**: map, archive and analysis of political violence reported in the news (Next.js, Prisma, Gemini).
+- **[FizzBrush](https://fizzbrush.com)**: website and content system for a London painting and decorating company (Next.js, Payload CMS).
+- **[Network for People's Action](https://ournpa.org)**: website of a political platform in Bangladesh (Ruby on Rails, PostgreSQL). Main developer.
+- **[Jonovasshya](https://jonovasshya.com)**: bilingual site for a citizens' policy initiative, with its own content system (Next.js, Prisma).
+
+**Business tools, at Metamorphosis**
+- **[Pivot to PDF](https://apps.odoo.com/apps/modules/19.0/pivot2pdf)**: Odoo module that exports pivot reports as PDF. Main developer.
+- **Barikoi Maps for Odoo**: address autocomplete and maps for Bangladesh inside Odoo 19. Co-developer.
+
+**AI tools and university projects**
+- **[YouTube Blog Generator](https://github.com/MusfiqurTuhin/youtube-blog-generator)**: turns a YouTube video into an illustrated blog post with Gemini (Next.js).
 - **RiceResQ**: AI rice disease detection and pesticide recommendation. Champion, Final Year Design Project, Fall 2024.
+- **[BhangariWala](https://github.com/sonjoy2074/Bhangariwala-SElab)**: recyclable pickup and selling platform (TypeScript).
 - **[CSEasy](https://github.com/MusfiqurTuhin/CSEasy_Project)**: Bangla CSE content platform (PHP).
 
 ## Skills
-- **Languages:** Python, TypeScript, JavaScript, Java, C++, PHP, SQL
-- **ML and AI:** TensorFlow, PyTorch, Keras, scikit-learn, OpenCV, Hugging Face Transformers
-- **Tools:** Git, Docker, Linux, Colab, Roboflow
-- **Design:** Figma, Illustrator, Canva
+- **Languages:** TypeScript, JavaScript, Python, Swift, Ruby, PHP, SQL, Java, C++
+- **Web:** React, Next.js, Tailwind CSS, Three.js, Payload CMS
+- **Backend:** Node.js, NestJS, Express, FastAPI, Ruby on Rails, Prisma, Odoo
+- **Data:** PostgreSQL, Redis, S3-compatible storage
+- **Desktop and mobile:** SwiftUI, Tauri, React Native (Expo), Flutter
+- **ML and AI:** TensorFlow, PyTorch, Keras, scikit-learn, OpenCV, Hugging Face Transformers, MCP servers, Gemini and OpenAI APIs
+- **Testing and delivery:** Vitest, Jest, Playwright, GitHub Actions, Docker, Nginx, Linux
+- **Design and video:** Figma, Illustrator, Canva, Remotion
 
 ## Experience
 - **Chief Strategy and Technology Officer**, HaorGrix, June 2026 to present. Technical strategy and engineering delivery.
@@ -79,4 +101,10 @@ Seven peer-reviewed papers (six IEEE, one Springer Nature). First author on four
 - B.Sc. in Computer Science and Engineering (Major: Data Science), United International University, 2021 to 2025.
 
 ## Community
-- Founder, Muktanchol Sahittya Chorcha Kendro: 50+ literature festivals and cultural events, 2020 to present.
+- **Founder and lead organizer, Muktanchol Sahitya Charcha Kendro**, 2020 to 2024. A literary movement: 3 national festivals, 7 literary magazines and 100+ public programs.
+- **Founder and general secretary, [Ovizatri](https://www.facebook.com/ovizatri.club)**, 2016 to 2020. A voluntary network across 9 upazilas of Habiganj, with 2,000+ volunteers.
+- **Blood donation volunteer**, 2017 to present. 500+ bags arranged across Habiganj, Sylhet and Dhaka.
+- **[Network for People's Action](https://ournpa.org)** and **[Shompriti Jatra](https://www.facebook.com/march4harmony)**: active in a people-centred political platform and a citizens' movement for religious and cultural harmony.
+- **July Uprising, 2024**: helped lead student mobilization, then took part in the university reform movement.
+
+More on [musfiqurtuhin.me](https://musfiqurtuhin.me).
