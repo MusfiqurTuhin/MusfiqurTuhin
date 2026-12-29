@@ -36,7 +36,7 @@
 - **[Fly Education](https://flyeducationbd.com)**: a study-abroad consultancy run from one system. I chose a single application for the public site, student portal, partner portal and staff workspace. It searches 500,000+ programmes at nearly 12,000 universities in 23 countries. Lead developer.
 - **[Pi Credits](https://picredits.com)**: medication funding for personal-injury clients in the US. Law firms prepay into a credit wallet, and every credit is tracked to settlement. Built as multi-tenant SaaS, so each company gets its own branded space. Lead developer.
 - **[FileGrix](https://github.com/HaorGrix/ultimate-viewer)**: opens 527 file types inside VS Code, Cursor and similar editors, with no network calls and no telemetry. 3,400+ downloads, rated 5.0 on Open VSX. Free and open source. Creator and main developer.
-- **[MCP servers](https://haorgrix.com/products/mcp)**: 34 servers with 2,500+ tools that let AI agents work in Cloudflare, AWS, GitHub, Meta and more. Changes run as a dry run first, and destructive ones need an exact confirmation. Lead developer.
+- **[MCP servers](https://haorgrix.com/products/mcp)**: 34 servers with 2,500+ tools that let AI agents work in Cloudflare, AWS, GitHub, Meta and more. Most can preview a change as a dry run, and destructive actions need explicit confirmation. Lead developer.
 
 ## Milestones
 - **December 2026:** FileGrix 1.0 released on the VS Code Marketplace and Open VSX.
